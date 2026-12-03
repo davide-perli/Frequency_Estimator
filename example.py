@@ -1,7 +1,6 @@
 import numpy as np, pandas as pd
 from skimage.feature import hog
 from sklearn.metrics import accuracy_score, balanced_accuracy_score, classification_report
-from sklearn.model_selection import train_test_split
 from keras.datasets import cifar10
 from FreqEst import FrequencyEstimator
 
