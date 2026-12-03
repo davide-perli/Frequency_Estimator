@@ -1,5 +1,6 @@
 __pycache__/
 .vscode/
 classified_cookies.csv
+main.py
 mitbih_test.csv
 mitbih_train.csv
